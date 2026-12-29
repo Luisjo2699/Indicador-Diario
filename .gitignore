@@ -1,0 +1,12 @@
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.pdf
+cache_*.json
