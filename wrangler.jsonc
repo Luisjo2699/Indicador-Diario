@@ -1,0 +1,9 @@
+{
+  "name": "indicador-diario",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "single-page-application"
+  }
+}
+
